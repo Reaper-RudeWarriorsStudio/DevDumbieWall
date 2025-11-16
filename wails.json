@@ -1,0 +1,25 @@
+{
+  "name": "DevDumbieWall",
+  "version": "v2.0.0",
+  "author": {
+    "name": "Reaper-RudeWarriorsStudio",
+    "email": ""
+  },
+  "info": "Desktop Performance Dashboard and Drive Analysis Tool",
+  "nsisType": "multiple",
+  "wailsjsdir": "./frontend",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "debounceMS": 750,
+  "reloadDirectories": "frontend/src",
+  "appargs": "",
+  "runNonNativeBuildScript": false,
+  "preBuildHooks": {
+    "before:build": ""
+  },
+  "postBuildHooks": {
+    "after:build": ""
+  }
+}
